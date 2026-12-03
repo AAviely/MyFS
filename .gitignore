@@ -1,72 +1,38 @@
 # ==============================================================================
-# gem5-XSim Co-Simulation Framework .gitignore
+# MyFS .gitignore
 # ==============================================================================
 
-# ------------------------------------------------------------------------------
 # IDEs and Editors
-# ------------------------------------------------------------------------------
-# Visual Studio Code
 .vscode/
 *.code-workspace
-
-# CLion / PyCharm / IntelliJ
 .idea/
 *.iml
 *.iws
-
-# Visual Studio (Windows / MSBuild)
 .vs/
-*.sln
-*.suo
-*.user
-*.vcxproj*
-
-# Temporary & Editor swap files
 *.swp
 *.swo
 *~
 .DS_Store
 Thumbs.db
 
-# ------------------------------------------------------------------------------
-# Python
-# ------------------------------------------------------------------------------
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-env/
-venv/
-build/
-dist/
-*.egg-info/
-.pytest_cache/
-
-# ------------------------------------------------------------------------------
-# C/C++ Compilation (gem5 / DPI / Firmware)
-# ------------------------------------------------------------------------------
-# Object files & Binaries
+# C/C++ Compilation Artifacts
 *.o
-*.ko
 *.obj
 *.elf
 *.bin
 *.out
-
-# Shared/Static libraries
 *.lib
 *.a
 *.la
 *.lo
+*.so
 *.dll
 *.dylib
-
-# Precompiled Headers
 *.gch
 *.pch
 
-# CMake & Ninja generated
+# CMake & Ninja
+build/
 cmake-build-*/
 CMakeCache.txt
 CMakeFiles/
@@ -76,34 +42,10 @@ install_manifest.txt
 .ninja_*
 compile_commands.json
 
-# ------------------------------------------------------------------------------
-# gem5 Specific
-# ------------------------------------------------------------------------------
-m5out/
-gem5/build/
-gem5/m5out/
+# Disk Images, Logs & Runtime Files
+*.img
+*.log
 *.trc
 *.trace
-*.opt
-*.debug
-*.fast
-
-# ------------------------------------------------------------------------------
-# XSim / Xilinx Specific
-# ------------------------------------------------------------------------------
-xsim.dir/
-xvlog.pb
-xelab.pb
-xsim.pb
-xsim.jou
-xsim.log
-webtalk_*.jou
-webtalk_*.log
-*.wdb
-*.vcd
-
-# ------------------------------------------------------------------------------
-# Sockets / IPC
-# ------------------------------------------------------------------------------
 *.sock
 *.socket
